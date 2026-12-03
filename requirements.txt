@@ -1,0 +1,5 @@
+pandas
+pytest
+tinygrad
+matplotlib
+PySide6-Essentials

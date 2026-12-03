@@ -1,0 +1,30 @@
+# Original UCI download and generated data are kept locally only
+data/raw/
+data/processed/
+
+# Temporary report preview files
+.report_preview/
+
+# Personal project notes
+where we found them.txt
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local environment files
+.venv/
+venv/
+
+# Local executable built for the dashboard
+SmartEnergyDashboard.exe
+build/
+dist/
+SmartEnergyDashboard.spec
+
+# Local build logs
+*.log
+
+# Private submission documents kept locally only
+docs/*.docx
+docs/*.pptx
